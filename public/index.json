@@ -1,0 +1,18 @@
+{
+  "name": "zetazero",
+  "sources": [
+    {
+      "id": "es.zonatmo",
+      "name": "ZonaTMO",
+      "version": 1,
+      "iconURL": "icons/es.zonatmo-v1.png",
+      "downloadURL": "sources/es.zonatmo-v1.aix",
+      "languages": [
+        "es"
+      ],
+      "contentRating": 1,
+      "baseURL": "https://zonatmo.org",
+      "minAppVersion": "0.7.0"
+    }
+  ]
+}
