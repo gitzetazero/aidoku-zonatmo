@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/icons/es.zonatmo-v1.png" alt="" width="96">
+<img src="sources/es.zonatmo/res/icon.png" alt="" width="96">
 
 # aidoku-zonatmo
 

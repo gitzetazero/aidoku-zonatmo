@@ -2,7 +2,7 @@
 	"info": {
 		"id": "es.zonatmo",
 		"name": "ZonaTMO",
-		"version": 1,
+		"version": 2,
 		"url": "https://zonatmo.org",
 		"languages": ["es"],
 		"contentRating": 1,
