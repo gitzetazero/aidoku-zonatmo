@@ -8,6 +8,9 @@ Fuente no oficial de [ZonaTMO](https://zonatmo.org) para [Aidoku](https://aidoku
 
 [![Read in English](https://img.shields.io/badge/Read_in-English-blue?style=for-the-badge)](README.en.md)
 
+[![Aidoku](https://img.shields.io/badge/A%C3%B1adir_a-Aidoku-c42646?style=for-the-badge)](https://gitzetazero.github.io/aidoku-zonatmo/)
+[![.aix](https://img.shields.io/badge/Descargar-.aix-3a2f4e?style=for-the-badge)](https://github.com/gitzetazero/aidoku-zonatmo/raw/main/public/es.zonatmo.aix)
+
 </div>
 
 ## Instalación
@@ -43,6 +46,7 @@ Para publicar un cambio, sube `version` en `res/source.json`, vuelve a empaqueta
 
 ```sh
 aidoku build sources/es.zonatmo/package.aix -o public -n zetazero
+cp public/sources/es.zonatmo-v<version>.aix public/es.zonatmo.aix
 ```
 
 ## Aviso legal
