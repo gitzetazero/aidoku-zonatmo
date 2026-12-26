@@ -4,33 +4,33 @@
 
 # aidoku-zonatmo
 
-Unofficial [ZonaTMO](https://zonatmo.org) source for [Aidoku](https://aidoku.app)
+Fuente no oficial de [ZonaTMO](https://zonatmo.org) para [Aidoku](https://aidoku.app)
 
-[![Leer en español](https://img.shields.io/badge/Leer_en-Espa%C3%B1ol-red?style=for-the-badge)](README.es.md)
+[![Read in English](https://img.shields.io/badge/Read_in-English-blue?style=for-the-badge)](README.en.md)
 
 </div>
 
-## Installation
+## Instalación
 
-In Aidoku, add this URL as a source list:
+En Aidoku, añade esta URL como lista de fuentes:
 
 ```
 https://raw.githubusercontent.com/gitzetazero/aidoku-zonatmo/main/public/index.min.json
 ```
 
-Or download the `.aix` file from [`public/sources`](public/sources) and open it with Aidoku.
+O descarga el archivo `.aix` de [`public/sources`](public/sources) y ábrelo con Aidoku.
 
-## Features
+## Funciones
 
-- Search by title
-- Manga details, chapter list and reader
-- Opens ZonaTMO links
+- Búsqueda por título
+- Detalles del manga, lista de capítulos y lector
+- Apertura de enlaces de ZonaTMO
 
-Filters are not available yet.
+Todavía no hay filtros.
 
-## Building
+## Compilar
 
-Requires Rust.
+Necesitas Rust.
 
 ```sh
 rustup target add wasm32-unknown-unknown
@@ -39,24 +39,24 @@ cd sources/es.zonatmo
 aidoku package
 ```
 
-To publish a change, bump `version` in `res/source.json`, package again, and rebuild the list from the repository root:
+Para publicar un cambio, sube `version` en `res/source.json`, vuelve a empaquetar y regenera la lista desde la raíz del repositorio:
 
 ```sh
 aidoku build sources/es.zonatmo/package.aix -o public -n zetazero
 ```
 
-## Disclaimer
+## Aviso legal
 
-- **No affiliation.** This is an independent project. It is not affiliated with, endorsed by or sponsored by ZonaTMO, Aidoku or any author or publisher. All names and trademarks belong to their respective owners.
-- **No content hosted.** This repository contains only source code and its compiled package. It does not host, store, upload or distribute any manga, images or other third-party works. The app requests content directly from the website to the user's device.
-- **No control over third parties.** The author does not operate the website and is not responsible for its content, legality, availability or privacy practices.
-- **User responsibility.** You are responsible for complying with the laws of your country, the website's terms and the rights of copyright holders. Please support creators by using official releases.
-- **No warranty.** The software is provided "as is". To the extent permitted by law, the author is not liable for any damage or claim arising from its use. See [LICENSE](LICENSE).
+- **Sin afiliación.** Este es un proyecto independiente. No está afiliado, respaldado ni patrocinado por ZonaTMO, Aidoku ni ningún autor o editorial. Los nombres y marcas pertenecen a sus respectivos propietarios.
+- **No aloja contenido.** Este repositorio contiene solo código fuente y su paquete compilado. No aloja, almacena, sube ni distribuye mangas, imágenes u otras obras de terceros. La app pide el contenido directamente a la web desde el dispositivo del usuario.
+- **Sin control sobre terceros.** El autor no gestiona la web y no se responsabiliza de su contenido, legalidad, disponibilidad ni prácticas de privacidad.
+- **Responsabilidad del usuario.** Eres responsable de cumplir las leyes de tu país, las condiciones de la web y los derechos de autor. Apoya a los creadores usando las ediciones oficiales.
+- **Sin garantía.** El software se ofrece «tal cual». En la medida en que la ley lo permita, el autor no responde de daños ni reclamaciones derivados de su uso. Consulta la [LICENSE](LICENSE).
 
-## Takedown requests
+## Solicitudes de retirada
 
-If you are a rights holder or the website's operator and have a concern about this project, please [open an issue](https://github.com/gitzetazero/aidoku-zonatmo/issues). Requests will be reviewed promptly.
+Si eres titular de derechos o responsable de la web y este proyecto te preocupa, [abre una incidencia](https://github.com/gitzetazero/aidoku-zonatmo/issues). Las solicitudes se revisarán con prontitud.
 
-## License
+## Licencia
 
-[MIT](LICENSE). The license covers this project's code only, not any content accessed through it.
+[MIT](LICENSE). La licencia cubre solo el código de este proyecto, no el contenido al que se accede con él.

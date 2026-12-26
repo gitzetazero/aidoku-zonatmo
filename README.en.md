@@ -1,0 +1,62 @@
+<div align="center">
+
+<img src="public/icons/es.zonatmo-v1.png" alt="" width="96">
+
+# aidoku-zonatmo
+
+Unofficial [ZonaTMO](https://zonatmo.org) source for [Aidoku](https://aidoku.app)
+
+[![Leer en español](https://img.shields.io/badge/Leer_en-Espa%C3%B1ol-red?style=for-the-badge)](README.md)
+
+</div>
+
+## Installation
+
+In Aidoku, add this URL as a source list:
+
+```
+https://raw.githubusercontent.com/gitzetazero/aidoku-zonatmo/main/public/index.min.json
+```
+
+Or download the `.aix` file from [`public/sources`](public/sources) and open it with Aidoku.
+
+## Features
+
+- Search by title
+- Manga details, chapter list and reader
+- Opens ZonaTMO links
+
+Filters are not available yet.
+
+## Building
+
+Requires Rust.
+
+```sh
+rustup target add wasm32-unknown-unknown
+cargo install --git https://github.com/Aidoku/aidoku-rs aidoku-cli
+cd sources/es.zonatmo
+aidoku package
+```
+
+To publish a change, bump `version` in `res/source.json`, package again, and rebuild the list from the repository root:
+
+```sh
+aidoku build sources/es.zonatmo/package.aix -o public -n zetazero
+```
+
+## Disclaimer
+
+- **No affiliation.** This is an independent project. It is not affiliated with, endorsed by or sponsored by ZonaTMO, Aidoku or any author or publisher. All names and trademarks belong to their respective owners.
+- **No content hosted.** This repository contains only source code and its compiled package. It does not host, store, upload or distribute any manga, images or other third-party works. The app requests content directly from the website to the user's device.
+- **No control over third parties.** The author does not operate the website and is not responsible for its content, legality, availability or privacy practices.
+- **User responsibility.** You are responsible for complying with the laws of your country, the website's terms and the rights of copyright holders. Please support creators by using official releases.
+- **No warranty.** The software is provided "as is". To the extent permitted by law, the author is not liable for any damage or claim arising from its use. See [LICENSE](LICENSE).
+
+## Takedown requests
+
+If you are a rights holder or the website's operator and have a concern about this project, please [open an issue](https://github.com/gitzetazero/aidoku-zonatmo/issues). Requests will be reviewed promptly.
+
+## License
+
+[MIT](LICENSE). The license covers this project's code only, not any content accessed through it.
