@@ -15,13 +15,22 @@ Unofficial [ZonaTMO](https://zonatmo.org) source for [Aidoku](https://aidoku.app
 
 ## Installation
 
-In Aidoku, add this URL as a source list:
+1. Open the **[install page](https://gitzetazero.github.io/aidoku-zonatmo/)** (in Spanish) on your iPhone or iPad, with Aidoku already installed.
+2. Tap **Añadir a Aidoku** (Add to Aidoku).
+3. In Aidoku, install **ZonaTMO** from the source list.
+
+<details>
+<summary>Manual installation</summary>
+
+Add this URL in Aidoku as a source list:
 
 ```
 https://raw.githubusercontent.com/gitzetazero/aidoku-zonatmo/main/public/index.min.json
 ```
 
-Or download the `.aix` file from [`public/sources`](public/sources) and open it with Aidoku.
+Or download the [`.aix` file](https://github.com/gitzetazero/aidoku-zonatmo/raw/main/public/es.zonatmo.aix) and open it with Aidoku.
+
+</details>
 
 ## Features
 
