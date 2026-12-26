@@ -66,14 +66,6 @@ fn texts(html: &Document, selector: &str) -> Vec<String> {
 		.unwrap_or_default()
 }
 
-fn viewer_for(key: &str) -> Viewer {
-	if key.contains("/manga/") {
-		Viewer::RightToLeft
-	} else {
-		Viewer::Webtoon
-	}
-}
-
 fn parse_status(text: &str) -> MangaStatus {
 	let text = text.to_lowercase();
 	if text.contains("en curso") || text.contains("publicándose") {
@@ -142,7 +134,7 @@ impl Source for ZonaTmo {
 
 			entries.push(Manga {
 				url: Some(format!("{BASE}/{key}")),
-				viewer: viewer_for(&key),
+				viewer: Viewer::Webtoon,
 				key,
 				title,
 				cover,
@@ -197,7 +189,7 @@ impl Source for ZonaTmo {
 
 			let info = texts(&html, ".zt-hd__info, .zt-hd__meta, .zt-hd__stats").join(" ");
 			manga.status = parse_status(&info);
-			manga.viewer = viewer_for(&manga.key);
+			manga.viewer = Viewer::Webtoon;
 			manga.url = Some(url);
 
 			if needs_chapters {
