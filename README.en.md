@@ -34,11 +34,10 @@ Or download the [`.aix` file](https://github.com/gitzetazero/aidoku-zonatmo/raw/
 
 ## Features
 
-- Search by title
-- Manga details, chapter list and reader
+- Search by title, with sort, type, demography, status, author and genre filters
+- Manga details, chapter list (with dates and scanlation groups) and reader
+- Reading direction set by series type
 - Opens ZonaTMO links
-
-Filters are not available yet.
 
 ## Building
 

@@ -34,11 +34,10 @@ O descarga el [archivo `.aix`](https://github.com/gitzetazero/aidoku-zonatmo/raw
 
 ## Funciones
 
-- Búsqueda por título
-- Detalles del manga, lista de capítulos y lector
+- Búsqueda por título, con orden y filtros de tipo, demografía, estado, autor y género
+- Detalles del manga, lista de capítulos (con fecha y grupo) y lector
+- Dirección de lectura según el tipo de serie
 - Apertura de enlaces de ZonaTMO
-
-Todavía no hay filtros.
 
 ## Compilar
 
